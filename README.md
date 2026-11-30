@@ -2,15 +2,15 @@
 
 ```bash
 $ whoami
-Desarrollador Full-Stack & especialista en automatización con IA
+Ingeniero de Sistemas · Desarrollador Full-Stack & especialista en automatización con IA
 📍 Montería, Colombia
 ```
 
-Ingeniero de Sistemas (grado en noviembre de 2026). Construyo productos web completos con
+Ingeniero de Sistemas de la Universidad del Sinú (graduado en noviembre de 2026). Construyo productos web completos con
 **React, Next.js, TypeScript y Firebase**, y automatizo procesos de negocio con **n8n y
 agentes de IA**. En 2026 entregué **once productos a clientes reales**: una tienda en línea
 con pasarela de pagos, software de gestión para una clínica odontológica y varios sistemas
-de agendamiento. Creador de **CandyDatos**, mi proyecto de tesis.
+de agendamiento. Creador de **CandyDatos**, mi trabajo de grado.
 
 🌐 **Portafolio: [jesusvargas.web.app](https://jesusvargas.web.app)**
 
@@ -36,7 +36,7 @@ de agendamiento. Creador de **CandyDatos**, mi proyecto de tesis.
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
-| ⭐ [CandyDatos](https://candydatos.web.app) | Plataforma de reclutamiento con entrevistas IA en tiempo real (proyecto de tesis) | React · Firebase · Gemini AI |
+| ⭐ [CandyDatos](https://candydatos.web.app) | Plataforma de reclutamiento con entrevistas IA en tiempo real (trabajo de grado) | React · Firebase · Gemini AI |
 | [FlowCraft](https://jv-flowcraft.web.app) | Automatizaciones n8n listas para producción: agentes IA, CRM y bots de Telegram | n8n · React · Firebase |
 | [AI CV Analyzer](https://github.com/lilseniorj/ai-cv-analyzer) | Analizador de hojas de vida con IA | React · Puter.js |
 | [Food Ordering App](https://github.com/lilseniorj/food_ordering) | App de delivery con autenticación de Google | React Native · TypeScript |
