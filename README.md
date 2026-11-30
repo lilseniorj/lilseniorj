@@ -8,7 +8,7 @@ Ingeniero de Sistemas · Desarrollador Full-Stack & especialista en automatizaci
 
 Ingeniero de Sistemas de la Universidad del Sinú (graduado en noviembre de 2026). Construyo productos web completos con
 **React, Next.js, TypeScript y Firebase**, y automatizo procesos de negocio con **n8n y
-agentes de IA**. En 2026 entregué **once productos a clientes reales**: una tienda en línea
+agentes de IA**. En 2026 entregué **productos web a clientes reales**: una tienda en línea
 con pasarela de pagos, software de gestión para una clínica odontológica y varios sistemas
 de agendamiento. Creador de **CandyDatos**, mi trabajo de grado.
 
@@ -23,9 +23,6 @@ de agendamiento. Creador de **CandyDatos**, mi trabajo de grado.
 | **Chuky Tattoo** | Sitio y sistema de reservas de citas para tatuador, con panel de administración | React · TypeScript · Firebase |
 | [**Yonkō Bar & Vape**](https://yonkobarvape.web.app) | Carta digital por QR con pedidos y reservas; login con Google al enviar, como filtro anti-spam | React · Firebase Auth |
 | [**Luxtro**](https://luxtro-co.web.app) | Landing de producto para marca de cera capilar, con formulario y carrusel | React 19 · Vite · Tailwind · EmailJS |
-| **El Roble Parrilla Bar** | Landing cinematográfica: el video de fondo avanza cuadro a cuadro con el scroll | React · Vite · GSAP ScrollTrigger · Lenis |
-| **Restaurante Wrap** | Sitio de una página con carta completa, pedidos por WhatsApp y mapa, sin dependencias | HTML · CSS · JavaScript |
-| **DJ Steve Jost** | Web de marca personal con tarjeta de Instagram integrada | HTML · CSS · JavaScript |
 | **Lubricantes La 30** | Control de cambios de aceite con consulta por placa o cédula | JavaScript · Supabase · SQL |
 | **SURTICLINICAS** | Tableros de ventas, clientes, rotación de inventario y proveedores | Power BI · DAX |
 
